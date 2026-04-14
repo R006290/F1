@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Logout</title>
+  <link rel="icon" href="images/nav_icon.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Auto redirect after 3 seconds -->
+  <meta http-equiv="refresh" content="3;url=index.html">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    a {
+      color: #00ffff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+
+  <script>
+    // JS logout simulation
+    window.onload = function () {
+      alert("You have been logged out");
+
+      // Clear local storage (simulate logout)
+      localStorage.clear();
+      sessionStorage.clear();
+
+      // Redirect after 2 seconds (backup redirect)
+      setTimeout(function () {
+        window.location.href = "index.html";
+      }, 2000);
+    };
+  </script>
+</head>
+
+<body>
+
+<div class="logout-photo-card">
+  <img src="images/bannerimg.jpg" alt="Formula 1 night race scene">
+  <div class="logout-copy">
+    <h2>You have been logged out</h2>
+    <p>Redirecting to home page...</p>
+    <br>
+    <a href="index.html">Go to Home</a>
+  </div>
+</div>
+
+</body>
+</html>

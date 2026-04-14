@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 Race - Book Tickets</title>
+  <link rel="icon" href="images/nav_icon.png" type="image/png">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html">
+        <img src="images/main_logo.png" alt="F1 Hero" height="70" width="80">
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About us</a></li>
+        <li><a href="driver.html">Driver</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="races.html">Races</a></li>
+
+        <!-- Static menu -->
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="bookticket-mainpage" style="padding: 6% 0;">
+    <div class="container">
+      <div style="max-width: 1400px; margin: 0 auto;">
+
+        <section class="page-hero-photo" style="border-radius:24px; min-height:340px;">
+          <img src="images/uprace7.jpg" alt="Ticket booking race experience">
+          <div class="page-hero-content">
+            <h1>Book Tickets</h1>
+            <p>Choose your ticket type with circuit visuals and premium race-day options.</p>
+          </div>
+        </section>
+
+        <!-- Static Race Info -->
+        <div style="background: white; padding: 2rem; border-radius: 10px; margin-bottom: 2rem;">
+          <h2>Monaco Grand Prix</h2>
+          <p><strong>Track:</strong> Circuit de Monaco</p>
+          <p><strong>Location:</strong> Monaco</p>
+          <p><strong>Date:</strong> May 25, 2026</p>
+          <p><strong>Time:</strong> 3:00 PM</p>
+          <p><strong>Description:</strong> One of the most iconic races in Formula 1.</p>
+          <div class="booking-media-row">
+            <img src="images/f1 (1).jpg" alt="Monaco Grand Prix atmosphere">
+            <img src="images/uprace4.jpg" alt="Monaco circuit photo">
+          </div>
+        </div>
+
+        <!-- Ticket Types -->
+        <div style="background: white; padding: 2rem; border-radius: 10px;">
+          <h3>Available Ticket Types</h3>
+
+          <!-- Ticket 1 -->
+          <div style="border:1px solid #ddd; padding:1rem; margin-bottom:1rem;">
+            <h4>General Admission</h4>
+            <p>Basic access to race viewing areas</p>
+            <p>Price: $100</p>
+            <p>Available: 50 tickets</p>
+
+            <form>
+              <label>Quantity:</label>
+              <input type="number" min="1" max="50" value="1">
+              <button type="submit" class="btn">Book Now</button>
+            </form>
+          </div>
+
+          <!-- Ticket 2 -->
+          <div style="border:1px solid #ddd; padding:1rem; margin-bottom:1rem;">
+            <h4>VIP Pass</h4>
+            <p>Premium seating with lounge access</p>
+            <p>Price: $500</p>
+            <p>Available: 10 tickets</p>
+
+            <form>
+              <label>Quantity:</label>
+              <input type="number" min="1" max="10" value="1">
+              <button type="submit" class="btn">Book Now</button>
+            </form>
+          </div>
+
+          <!-- Sold Out Example -->
+          <div style="border:1px solid #ddd; padding:1rem;">
+            <h4>Exclusive Pit Access</h4>
+            <p>Behind-the-scenes experience</p>
+            <p>Price: $1000</p>
+            <p><strong>SOLD OUT</strong></p>
+          </div>
+
+        </div>
+
+        <div style="text-align:center; margin-top:3rem;">
+          <a href="index.html" class="btn"
+            style="padding:10px 20px; background:#6c757d; color:white; text-decoration:none;">
+            Back to Home
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer style="background:#181818; color:#fff; text-align:center; padding:20px;">
+  <p>&copy; 2026 F1 Ticket Booking. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

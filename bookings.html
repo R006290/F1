@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 Race - My Bookings</title>
+
+  <link rel="icon" href="images/nav_icon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="sticky">
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html">
+        <img src="images/main_logo.png" alt="F1 Hero" height="70" width="80">
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About us</a></li>
+        <li><a href="driver.html">Driver</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="races.html">Races</a></li>
+
+        <!-- Static -->
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="booking-section">
+    <div class="container">
+
+      <section class="page-hero-photo" style="border-radius:24px; min-height:340px; margin-top:100px;">
+        <img src="images/f1 (4).jpg" alt="Booked Formula 1 grand prix experience">
+        <div class="page-hero-content">
+          <h1>My Bookings</h1>
+          <p>Track every ticket with race photos, booking details, and status updates in one place.</p>
+        </div>
+      </section>
+
+      <!-- Static Success Message -->
+      <div style="background:#28a745; color:white; padding:1rem; text-align:center; margin-bottom:1rem;">
+        Booking successful!
+      </div>
+
+      <!-- Static Table -->
+      <div style="background:white; border-radius:10px; overflow:hidden;">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Booking ID</th>
+              <th>Race</th>
+              <th>Track</th>
+              <th>Location</th>
+              <th>Date</th>
+              <th>Ticket Type</th>
+              <th>Quantity</th>
+              <th>Total Amount</th>
+              <th>Status</th>
+              <th>Booked On</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>#101</td>
+              <td>Monaco Grand Prix</td>
+              <td>Circuit de Monaco</td>
+              <td>Monaco</td>
+              <td>May 25, 2026<br><small>3:00 PM</small></td>
+              <td>VIP Pass</td>
+              <td>2</td>
+              <td>$1000</td>
+              <td><span style="background:#28a745; color:white; padding:4px 8px;">CONFIRMED</span></td>
+              <td>April 10, 2026</td>
+            </tr>
+
+            <tr>
+              <td>#102</td>
+              <td>British Grand Prix</td>
+              <td>Silverstone Circuit</td>
+              <td>UK</td>
+              <td>July 5, 2026<br><small>2:00 PM</small></td>
+              <td>General</td>
+              <td>1</td>
+              <td>$150</td>
+              <td><span style="background:#ffc107; color:black; padding:4px 8px;">PENDING</span></td>
+              <td>April 12, 2026</td>
+            </tr>
+
+            <tr>
+              <td>#103</td>
+              <td>Italian Grand Prix</td>
+              <td>Monza</td>
+              <td>Italy</td>
+              <td>September 6, 2026<br><small>3:30 PM</small></td>
+              <td>Premium</td>
+              <td>3</td>
+              <td>$900</td>
+              <td><span style="background:#dc3545; color:white; padding:4px 8px;">CANCELLED</span></td>
+              <td>April 5, 2026</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+      <div style="text-align:center; margin-top:2rem;">
+        <p style="color:#666;">
+          Total Bookings: 3 | Total Amount: $2050
+        </p>
+      </div>
+
+      <section class="section-shell">
+        <h2 style="margin-bottom:1rem;">Booked Race Gallery</h2>
+        <div class="booking-media-row">
+          <img src="images/uprace1.jpg" alt="Monaco race booking photo">
+          <img src="images/uprace2.jpg" alt="Silverstone race booking photo">
+          <img src="images/uprace3.jpg" alt="Monza race booking photo">
+        </div>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer style="background:#181818; color:#fff; text-align:center; padding:20px;">
+  <p>&copy; 2026 F1 Ticket Booking. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
